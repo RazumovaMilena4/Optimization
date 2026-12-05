@@ -14,10 +14,10 @@
 | № | Название | Ссылка | Готовность | Сдано? |
 |---|----------|--------|------------|--------|
 | 1 | Пользовательские запросы в веб-приложении | [ПР №1](https://github.com/RazumovaMilena4/Optimization/blob/main/Pr_works/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%201.md) | ✓ | ✓ |
-| 2 | MVC | [ПР №2](https://github.com/RazumovaMilena4/Optimization/blob/387cfa26671c368b4295d3eca93538811c830296/Pr_works/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%202.md) | ✓ | - |
+| 2 | MVC | [ПР №2](https://github.com/RazumovaMilena4/Optimization/blob/387cfa26671c368b4295d3eca93538811c830296/Pr_works/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%202.md) | ✓ | ✓ |
 | 3 | Оптимизация изображений | [ПР №3](https://github.com/RazumovaMilena4/Optimization/blob/df589c3d5db3095df49b7557038c8d72e981b482/Pr_works/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%203.md) | ✓ | ✓ |
-| 4 | Мобильная оптимизация и адаптивность | [ПР №4](https://github.com/RazumovaMilena4/Optimization/blob/dcf4f3d4dfa3941a845630cfa2f55292df9321aa/Pr_works/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%204.md) | ✓ | - |
-| 5 | Сниппеты, SEO-теги и семантическая разметка | [ПР №5](https://github.com/RazumovaMilena4/Optimization/blob/167c10f0c14149122a09b45b8b7ee20dba1f462a/Pr_works/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%205.md) | ✓ | - |
+| 4 | Мобильная оптимизация и адаптивность | [ПР №4](https://github.com/RazumovaMilena4/Optimization/blob/dcf4f3d4dfa3941a845630cfa2f55292df9321aa/Pr_works/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%204.md) | ✓ | ✓ |
+| 5 | Сниппеты, SEO-теги и семантическая разметка | [ПР №5](https://github.com/RazumovaMilena4/Optimization/blob/167c10f0c14149122a09b45b8b7ee20dba1f462a/Pr_works/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%205.md) | ✓ | ✓ |
 | 6 | Short Polling | [ПР №6]() | В работе |  |
 | 7 | Long Polling | [ПР №7]() | В работе |  |
 | 8 | SSE | [ПР №8]() | В работе |  |
@@ -32,7 +32,7 @@
 | № | Название | Ссылка | Готовность | Сдано? |
 |---|----------|--------|------------|--------|
 | 1 | Проведение общего аудита сайта | [ЛР №1](https://github.com/RazumovaMilena4/Optimization/blob/main/Laba/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%201.md) | ✓ | ✓ |
-| 2 | Техническая оптимизация | [ЛР №2](https://github.com/RazumovaMilena4/Optimization/blob/19b0ef99d0725ee0565bee72603dd80e903f8936/Laba/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%202.md) | ✓ | - |
+| 2 | Техническая оптимизация | [ЛР №2](https://github.com/RazumovaMilena4/Optimization/blob/19b0ef99d0725ee0565bee72603dd80e903f8936/Laba/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%202.md) | ✓ | ✓ |
 | 3 | Sitemap | [ЛР №3](https://github.com/RazumovaMilena4/Optimization/blob/27eaa981f9574383295e4ed1d93e4810cc37aa7a/Laba/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%203.md) | ✓ | ✓ |
 | 4 | Семантическое ядро | [ЛР №4](https://github.com/RazumovaMilena4/Optimization/blob/167c10f0c14149122a09b45b8b7ee20dba1f462a/Laba/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%204.md) | ✓ | - |
 | 5 | Адаптивный дизайн и UX-аудит | [ЛР №5](https://github.com/RazumovaMilena4/Optimization/blob/167c10f0c14149122a09b45b8b7ee20dba1f462a/Laba/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%205.md) | ✓ | - |
