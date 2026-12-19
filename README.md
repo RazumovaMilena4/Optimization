@@ -46,10 +46,10 @@
 | № | Название | Ссылка | Готовность | Сдано? |
 |---|----------|--------|------------|--------|
 | 1 | Аудит доступности сайта | [УП №1](https://github.com/RazumovaMilena4/Optimization/blob/b1a29252f1a414b842c41d25bea4c92edb1f7d09/Up/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B0%D1%8F%20%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0.%20%D0%A2%D0%B5%D0%BC%D0%B0%201.pdf) | ✓ | - |
-| 2 |  | [УП №2]() | В работе | - |
-| 3 |  | [УП №3]() | В работе | - |
+| 2 |  | [УП №2](https://github.com/RazumovaMilena4/Optimization/blob/a6fb8422173ca1315cfd54f85007321a50270b4e/Up/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B0%D1%8F%20%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0.%20%D0%A2%D0%B5%D0%BC%D0%B0%202.pdf) | ✓ | - |
+| 3 |  | [УП №3](https://github.com/RazumovaMilena4/Optimization/blob/a6fb8422173ca1315cfd54f85007321a50270b4e/Up/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B0%D1%8F%20%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0.%20%D0%A2%D0%B5%D0%BC%D0%B0%203.pdf) | ✓ | - |
 | 4 |  | [УП №4]() | В работе | - |
-| 5 |  | [УП №5]() | В работе | - |
+| 5 |  | [УП №5](https://github.com/RazumovaMilena4/Optimization/blob/a6fb8422173ca1315cfd54f85007321a50270b4e/Up/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B0%D1%8F%20%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0.%20%D0%A2%D0%B5%D0%BC%D0%B0%205.pdf) | ✓ | - |
 | 6 |  | [УП №6]() | В работе | - |
 
 ### Домашние работы (Dz)
