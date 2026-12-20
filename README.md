@@ -50,7 +50,8 @@
 | 3 | Создание и реализация стратегии контент-маркетинга, написание SEO-оптимизированного контента | [УП №3](https://github.com/RazumovaMilena4/Optimization/blob/a6fb8422173ca1315cfd54f85007321a50270b4e/Up/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B0%D1%8F%20%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0.%20%D0%A2%D0%B5%D0%BC%D0%B0%203.pdf) | ✓ | - |
 | 4 | Социальный медиа маркетинг | [УП №4](https://github.com/RazumovaMilena4/Optimization/blob/589a4ae2963cbc2f903b2f9eaa386587f9460694/Up/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B0%D1%8F%20%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0.%20%D0%A2%D0%B5%D0%BC%D0%B0%204.pdf) | ✓ | - |
 | 5 | Мобильный меркетинг | [УП №5](https://github.com/RazumovaMilena4/Optimization/blob/a6fb8422173ca1315cfd54f85007321a50270b4e/Up/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B0%D1%8F%20%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0.%20%D0%A2%D0%B5%D0%BC%D0%B0%205.pdf) | ✓ | - |
-| 6 |  | [УП №6]() | В работе | - |
+| 6 |  | [УП №6](https://github.com/RazumovaMilena4/Optimization/blob/db17a82af5a55fea11f404e34e12880569f418b2/Up/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B0%D1%8F%20%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0.%20%D0%A2%D0%B5%D0%BC%D0%B0%206.pdf) | ✓ | - |
+| Итоговый отчёт |  | [Итоговый отчёт]() |  | - |
 
 ### Домашние работы (Dz)
 | № | Название | Ссылка | Готовность | Сдано? |
